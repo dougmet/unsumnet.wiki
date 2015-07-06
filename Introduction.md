@@ -3,6 +3,7 @@ There are many networks that we are interested in for which we only have aggrega
 In matrix notation, the information we have is the row and column sums of the weighted adjacency network, $AW_{ij}$.
 
 $$R_i = \sum_j AW_{ij}$$
+
 $$C_i = \sum_j AW_{ji}$$
 
 In general there are many possible networks that could satisfy these constraints. The aim of the `unsumnet` package is to use methods fro mstatistical mechanics to evenly sample from these networks while allowing the user to choose the sparsity (number of edges).
