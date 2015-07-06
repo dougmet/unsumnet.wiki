@@ -73,7 +73,7 @@ plotUnsum(neastTrue, main="True network")
 plot(fit, main="Reconstructed network")
 ```
 
-![True network compared to `unsumnet` reconstructed network](introwiki_files/figure-markdown_github/unnamed-chunk-6-1.png) ![True network compared to `unsumnet` reconstructed network](introwiki_files/figure-markdown_github/unnamed-chunk-6-2.png)
+![True network compared to `unsumnet` reconstructed network](intro_figs/unnamed-chunk-6-1.png) ![True network compared to `unsumnet` reconstructed network](intro_figs/unnamed-chunk-6-2.png)
 
 Maximum Entropy Solution
 ------------------------
@@ -88,7 +88,7 @@ plotUnsum(neastTrue, main="True network")
 plotUnsum(neastME, main="Max Entropy")
 ```
 
-![True network compared to maximum entropy network](introwiki_files/figure-markdown_github/unnamed-chunk-7-1.png) ![True network compared to maximum entropy network](introwiki_files/figure-markdown_github/unnamed-chunk-7-2.png)
+![True network compared to maximum entropy network](intro_figs/unnamed-chunk-7-1.png) ![True network compared to maximum entropy network](intro_figs/unnamed-chunk-7-2.png)
 
 If no solution is possible then this function will return `FALSE`. This can be useful for testing impossible constraints.
 
@@ -101,7 +101,7 @@ In stability terms it is often the netted positions that are more relevant. This
 plotUnsum(nettedMatrix(neastTrue))
 ```
 
-![](introwiki_files/figure-markdown_github/unnamed-chunk-8-1.png)
+![](intro_figs/unnamed-chunk-8-1.png)
 
 Extra notes on `unsum`
 ----------------------
